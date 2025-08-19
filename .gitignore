@@ -1,0 +1,41 @@
+# Binaries
+iso_codes
+iso_codes.exe
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# MaxMind database files
+*.mmdb
+*.tar.gz
+data/
+
+# Output files
+*.json
+*.csv
+iso_codes_*
+country_data_*
+extracted_codes*
+my_codes*
+my_iso_codes*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
